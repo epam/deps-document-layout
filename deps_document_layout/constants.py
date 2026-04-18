@@ -1,0 +1,3 @@
+__all__ = ["DEFAULT_CONFIDENCE"]
+
+DEFAULT_CONFIDENCE: float = 1.0
